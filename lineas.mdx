@@ -1,0 +1,78 @@
+---
+title: "Líneas"
+icon: "user"
+---
+
+La pestaña de **Líneas** te permite administrar cada cuenta de forma individual, vinculando la parte técnica con la identidad de tus clientes para una automatización total.
+
+<Info>
+  En principio, su tabla de Líneas estará vacía, es necesario que siga este orden de sincronización para una efectiva descarga de base de datos.
+</Info>
+
+<Steps>
+  <Step title="Sincronizar Líneas">
+    Esto permite que el sistema primero se traiga las líneas del servidor
+
+    <ResponseExample>
+
+    ```json 200
+    Sincronización de X líneas completada con éxito.
+    ```
+
+    </ResponseExample>
+  </Step>
+  <Step title="Sincronizar Paquetes">
+    Completado el paso 1, deberá sincronizar los paquetes, de esta forma sus lineas tendrán la data real relacionada.
+  </Step>
+</Steps>
+
+## 🛠️ Parámetros de Configuración de Línea
+
+Al seleccionar una línea, tendrás acceso a un panel de herramientas avanzadas para ajustar el servicio según las necesidades del usuario:
+
+### 📝 Gestionar Notas
+
+- **Función:** Permite agregar comentarios internos que solo tú (como administrador o reseller) puedes ver.
+- **Uso sugerido:** Anotar acuerdos especiales, recordatorios de pagos pendientes o preferencias del cliente.
+
+### 👤 Desligar Cliente
+
+- **Función:** Remueve la vinculación entre la línea técnica y el perfil del contacto (Nombre y WhatsApp).
+- **Uso sugerido:** Úsalo cuando necesites liberar una línea para asignarla a un nuevo usuario o si el cliente decide no renovar.
+
+### ⏳ Renovar Servicio
+
+- **Función:** Extiende la fecha de vencimiento de la línea de forma inmediata.
+- **Proceso:** Al confirmar la renovación, el sistema actualiza la vigencia en el servidor y puede generar la notificación automática de agradecimiento al cliente.
+
+### 🔐 Gestión de Credenciales (Cambiar Usuario / Contraseña)
+
+- **Función:** Permite actualizar el _username_ o el _password_ de la línea directamente.
+- **Importante:** Al realizar un cambio aquí, el sistema sincroniza los nuevos datos con el servidor y los envía automáticamente al WhatsApp del cliente vinculado para evitar interrupciones en su servicio.
+
+### 🚫 Suspender Línea
+
+- **Función:** Realiza un corte temporal del acceso al servicio.
+- **Uso sugerido:** Ideal para casos de falta de pago o incumplimiento de términos, permitiendo reactivar la cuenta fácilmente una vez solventada la situación.
+
+---
+
+## 🔗 Vinculación y Sincronización
+
+### Ligar Cliente
+
+Para que la automatización funcione, es vital que cada línea tenga un cliente asignado. Esto permite que el sistema sepa a quién enviar los recordatorios de pago y los datos de acceso.
+
+### Ligar Aplicaciones
+
+Una de las funciones más potentes es la capacidad de "emparejar" la línea directamente con la aplicación que el cliente usa en su dispositivo:
+
+1. **Selecciona la App:** Elige entre Android, Roku, o reproductores para Samsung/LG/iOS.
+2. **Ingresa la MAC/Key:** Para Smart TVs, solo necesitas el identificador del dispositivo.
+3. **Sincronización:** El sistema cargará el contenido remotamente sin que el cliente tenga que escribir usuarios complejos en su televisor.
+
+---
+
+### 💡 Tip de Productividad
+
+> Si utilizas la función de **Cambiar Contraseña**, el cliente recibirá un mensaje instantáneo en su WhatsApp con sus nuevas credenciales y una guía de actualización. Esto reduce drásticamente las consultas de soporte técnico.

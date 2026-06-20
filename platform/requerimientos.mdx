@@ -1,0 +1,50 @@
+---
+title: "Requerimientos"
+icon: "code"
+---
+
+Para garantizar el correcto funcionamiento de **Client Area** y el despliegue de todas sus automatizaciones, es necesario contar con los siguientes elementos técnicos y credenciales de acceso.
+
+## ⚙️ Conectividad Base
+
+El panel está optimizado para trabajar en entornos de **Hosting estándar** (cPanel/Shared) o **VPS**, siempre que se cumplan las siguientes integraciones obligatorias:
+
+### 1. Endpoint de Xtream Masters
+
+Este es el pilar de la comunicación entre tu servidor y el panel de gestión.
+
+- **Obligatorio:** Debes suministrar la URL del endpoint proporcionada por tu proveedor.
+- **Función:** Permite la sincronización de líneas, la creación de usuarios y el control de los paquetes en tiempo real.
+
+### 2. API Key de Acceso
+
+La seguridad es nuestra prioridad.
+
+- **Obligatorio:** Se requiere una API Key válida y activa.
+- **Función:** Autentica cada petición realizada desde el panel hacia el backend de streaming, asegurando que solo tú tengas el control de tus datos.
+
+---
+
+## 📱 Integración de Comunicación
+
+Para que el sistema trabaje en "piloto automático" enviando mensajes y cobros, es indispensable la vinculación de WhatsApp.
+
+### WhatsApp Business / Personal
+
+- **Requerimiento:** Disponer de un dispositivo con WhatsApp activo para el escaneo del **Código QR**.
+- **Nota:** No requiere servicios externos adicionales; la vinculación es directa y nativa a través del panel.
+
+---
+
+## 👤 Identificación de Reseller
+
+Para la gestión de sub-rentas y carga de créditos, el sistema requiere tu identificador único:
+
+- **ID de Reseller:** Este código identifica tu cuenta dentro de la jerarquía de distribución y permite que las compras en la **Tienda** y las solicitudes de **Demos** se asignen correctamente a tu inventario.
+
+| **Requerimiento** | **Tipo** | **Importancia** |
+| :-- | :-- | :-- |
+| Endpoint XM | `URL` | Crítico |
+| API Key | `Token` | Crítico |
+| WhatsApp QR | `Vinculación` | Necesario para Automatización |
+| Reseller ID | `Numérico` | Necesario para Gestión |

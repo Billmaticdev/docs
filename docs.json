@@ -1,0 +1,69 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Guía del producto",
+  "description": "Panel Client Area | Xtream Masters",
+  "colors": {
+    "primary": "#03dbfb",
+    "light": "#03dbfb",
+    "dark": "#03dbfb"
+  },
+  "favicon": "/favicon.ico",
+  "icons": {
+    "library": "lucide"
+  },
+  "styling": {
+    "eyebrows": "breadcrumbs"
+  },
+  "contextual": {
+    "options": ["copy", "view", "assistant", "mcp", "add-mcp"]
+  },
+  "navigation": {
+    "directory": "card",
+    "groups": [
+      {
+        "group": "Xtream Masters Billing",
+        "icon": "layers",
+        "expanded": true,
+        "pages": [
+          "platform/requerimientos",
+          "platform/quickstart",
+          "lineas",
+          "resellers",
+          "active-codes",
+          "tienda",
+          "complementos",
+          "demos",
+          "whats-app",
+          "contactos",
+          "solicitudes"
+        ]
+      },
+      {
+        "group": "Panel Streaming v1.0",
+        "icon": "atom",
+        "expanded": true,
+        "pages": [
+          "instalacion"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "http://imgfz.com/i/bED9wCp.png",
+    "dark": "http://imgfz.com/i/35OyWIs.png"
+  },
+  "navbar": {
+    "links": [],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "telegram": "https://t.me/ingyoel"
+    }
+  }
+}
